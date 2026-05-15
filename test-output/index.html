@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 4 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-IRCTC_Suite" class="navigator-link">
+              <span class="suite-name border-failed">IRCTC_Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-IRCTC_Suite" class="navigator-link ">
+                    <span>C:\Users\2485859\eclipse-workspace\IRCTCFlightSearch_MiniProject_2485859\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-IRCTC_Suite" class="navigator-link ">
+                    <span class="test-stats">2 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-IRCTC_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-IRCTC_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-IRCTC_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-IRCTC_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-IRCTC_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">16 methods, 4 failed,   12 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-IRCTC_Suite" class="hide-methods failed suite-IRCTC_Suite"> (hide)</a> <!-- hide-methods failed suite-IRCTC_Suite -->
+                      <a href="#" panel-name="suite-IRCTC_Suite" class="show-methods failed suite-IRCTC_Suite"> (show)</a> <!-- show-methods failed suite-IRCTC_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-IRCTC_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc04_SelectDate">tc04_SelectDate</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc04_SelectDate">tc04_SelectDate</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc08_DisplayFlights">tc08_DisplayFlights</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc08_DisplayFlights">tc08_DisplayFlights</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-IRCTC_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-IRCTC_Suite" class="hide-methods passed suite-IRCTC_Suite"> (hide)</a> <!-- hide-methods passed suite-IRCTC_Suite -->
+                      <a href="#" panel-name="suite-IRCTC_Suite" class="show-methods passed suite-IRCTC_Suite"> (show)</a> <!-- show-methods passed suite-IRCTC_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-IRCTC_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc01_LaunchSite">tc01_LaunchSite</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc01_LaunchSite">tc01_LaunchSite</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc02_FromCity">tc02_FromCity</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc02_FromCity">tc02_FromCity</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc03_ToCity">tc03_ToCity</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc03_ToCity">tc03_ToCity</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc05_SelectClass">tc05_SelectClass</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc05_SelectClass">tc05_SelectClass</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc06_Search">tc06_Search</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc06_Search">tc06_Search</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc07_ValidateResults">tc07_ValidateResults</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-IRCTC_Suite" title="com.selenium.miniproject.FlightSearchTest" class="method navigator-link" hash-for-method="tc07_ValidateResults">tc07_ValidateResults</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-IRCTC_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-IRCTC_Suite" class="panel IRCTC_Suite">
+          <div class="suite-IRCTC_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.selenium.miniproject.FlightSearchTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc04_SelectDate">
+                  </a> <!-- tc04_SelectDate -->
+                  <span class="method-name">tc04_SelectDate</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //div[contains(@class,&apos;rdeparturedate&apos;)]
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.43.0&apos;, revision: &apos;dd0f534&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 147.0.3912.86, fedcm:accounts: true, goog:processID: 30116, ms:edgeOptions: {debuggerAddress: localhost:61517}, msedge: {msedgedriverVersion: 147.0.3912.86 (3a0d90fcf938..., userDataDir: C:\Users\2485859\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61517/devtoo..., se:cdpVersion: 147.0.3912.86, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 52371c89a5793e88cdbb9a38fda5ec31
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.selenium.miniproject.FlightSearchTest.tc04_SelectDate(FlightSearchTest.java:84)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 15 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc04_SelectDate">
+                  </a> <!-- tc04_SelectDate -->
+                  <span class="method-name">tc04_SelectDate</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //div[contains(@class,&apos;rdeparturedate&apos;)]
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.43.0&apos;, revision: &apos;dd0f534&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2485859\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57703}, goog:processID: 10408, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57703/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ef55647eabc2758dd8d93c48f50a60fc
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.selenium.miniproject.FlightSearchTest.tc04_SelectDate(FlightSearchTest.java:84)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 15 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc08_DisplayFlights">
+                  </a> <!-- tc08_DisplayFlights -->
+                  <span class="method-name">tc08_DisplayFlights</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.cssSelector: div.right-searchbarbtm-in, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;div.right-searchbarbtm-in&quot;}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.43.0&apos;, revision: &apos;dd0f534&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 147.0.3912.86, fedcm:accounts: true, goog:processID: 30116, ms:edgeOptions: {debuggerAddress: localhost:61517}, msedge: {msedgedriverVersion: 147.0.3912.86 (3a0d90fcf938..., userDataDir: C:\Users\2485859\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61517/devtoo..., se:cdpVersion: 147.0.3912.86, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 52371c89a5793e88cdbb9a38fda5ec31
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.selenium.miniproject.FlightSearchTest.tc08_DisplayFlights(FlightSearchTest.java:152)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 15 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc08_DisplayFlights">
+                  </a> <!-- tc08_DisplayFlights -->
+                  <span class="method-name">tc08_DisplayFlights</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.cssSelector: div.right-searchbarbtm-in, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;div.right-searchbarbtm-in&quot;}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.43.0&apos;, revision: &apos;dd0f534&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2485859\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57703}, goog:processID: 10408, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57703/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ef55647eabc2758dd8d93c48f50a60fc
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at com.selenium.miniproject.FlightSearchTest.tc08_DisplayFlights(FlightSearchTest.java:152)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 15 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-IRCTC_Suite-class-failed -->
+          <div class="suite-IRCTC_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.selenium.miniproject.FlightSearchTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc01_LaunchSite">
+                  </a> <!-- tc01_LaunchSite -->
+                  <span class="method-name">tc01_LaunchSite</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc01_LaunchSite">
+                  </a> <!-- tc01_LaunchSite -->
+                  <span class="method-name">tc01_LaunchSite</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc02_FromCity">
+                  </a> <!-- tc02_FromCity -->
+                  <span class="method-name">tc02_FromCity</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc02_FromCity">
+                  </a> <!-- tc02_FromCity -->
+                  <span class="method-name">tc02_FromCity</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc03_ToCity">
+                  </a> <!-- tc03_ToCity -->
+                  <span class="method-name">tc03_ToCity</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc03_ToCity">
+                  </a> <!-- tc03_ToCity -->
+                  <span class="method-name">tc03_ToCity</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc05_SelectClass">
+                  </a> <!-- tc05_SelectClass -->
+                  <span class="method-name">tc05_SelectClass</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc05_SelectClass">
+                  </a> <!-- tc05_SelectClass -->
+                  <span class="method-name">tc05_SelectClass</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc06_Search">
+                  </a> <!-- tc06_Search -->
+                  <span class="method-name">tc06_Search</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc06_Search">
+                  </a> <!-- tc06_Search -->
+                  <span class="method-name">tc06_Search</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc07_ValidateResults">
+                  </a> <!-- tc07_ValidateResults -->
+                  <span class="method-name">tc07_ValidateResults</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc07_ValidateResults">
+                  </a> <!-- tc07_ValidateResults -->
+                  <span class="method-name">tc07_ValidateResults</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-IRCTC_Suite-class-passed -->
+        </div> <!-- panel IRCTC_Suite -->
+        <div panel-name="test-xml-IRCTC_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\2485859\eclipse-workspace\IRCTCFlightSearch_MiniProject_2485859\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;IRCTC_Suite&quot;&gt;
+  &lt;test thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;Chrome_Test&quot;&gt;
+    &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.selenium.miniproject.FlightSearchTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Chrome_Test --&gt;
+  &lt;test thread-count=&quot;2&quot; parallel=&quot;tests&quot; name=&quot;Edge_Test&quot;&gt;
+    &lt;parameter name=&quot;browser&quot; value=&quot;edge&quot;/&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.selenium.miniproject.FlightSearchTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Edge_Test --&gt;
+&lt;/suite&gt; &lt;!-- IRCTC_Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-IRCTC_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for IRCTC_Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Chrome_Test (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Edge_Test (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-IRCTC_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for IRCTC_Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-IRCTC_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for IRCTC_Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_IRCTC_Suite');
+function tableData_IRCTC_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(16);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'tc08_DisplayFlights')
+data.setCell(0, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(0, 3, 15480);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'tc04_SelectDate')
+data.setCell(1, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(1, 3, 15472);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'tc08_DisplayFlights')
+data.setCell(2, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(2, 3, 15468);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'tc04_SelectDate')
+data.setCell(3, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(3, 3, 15048);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'tc06_Search')
+data.setCell(4, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(4, 3, 7200);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'tc06_Search')
+data.setCell(5, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(5, 3, 7162);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'tc01_LaunchSite')
+data.setCell(6, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(6, 3, 4759);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'tc03_ToCity')
+data.setCell(7, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(7, 3, 4032);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'tc03_ToCity')
+data.setCell(8, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(8, 3, 3773);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'tc01_LaunchSite')
+data.setCell(9, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(9, 3, 2822);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'tc02_FromCity')
+data.setCell(10, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(10, 3, 2642);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'tc02_FromCity')
+data.setCell(11, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(11, 3, 2560);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'tc05_SelectClass')
+data.setCell(12, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(12, 3, 1930);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'tc05_SelectClass')
+data.setCell(13, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(13, 3, 1884);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'tc07_ValidateResults')
+data.setCell(14, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(14, 3, 95);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'tc07_ValidateResults')
+data.setCell(15, 2, 'com.selenium.miniproject.FlightSearchTest')
+data.setCell(15, 3, 92);
+window.suiteTableData['IRCTC_Suite']= { tableData: data, tableDiv: 'times-div-IRCTC_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-IRCTC_Suite">
+              </div> <!-- times-div-IRCTC_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-IRCTC_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for IRCTC_Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-IRCTC_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-IRCTC_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.selenium.miniproject.FlightSearchTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp(chrome)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp(edge)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">tc01_LaunchSite</span>
+                <span class="method-start">4741 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc01_LaunchSite</span>
+                <span class="method-start">5037 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc01_LaunchSite status=SUCCESS method=FlightSearchTest.tc01_LaunchSite()[pri:1, ins...)</span>
+                <span class="method-start">7573 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc02_FromCity</span>
+                <span class="method-start">8070 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc01_LaunchSite status=SUCCESS method=FlightSearchTest.tc01_LaunchSite()[pri:1, ins...)</span>
+                <span class="method-start">9797 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc02_FromCity</span>
+                <span class="method-start">10370 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc02_FromCity status=SUCCESS method=FlightSearchTest.tc02_FromCity()[pri:2, instanc...)</span>
+                <span class="method-start">10634 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc03_ToCity</span>
+                <span class="method-start">11103 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc02_FromCity status=SUCCESS method=FlightSearchTest.tc02_FromCity()[pri:2, instanc...)</span>
+                <span class="method-start">13018 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc03_ToCity</span>
+                <span class="method-start">13534 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc03_ToCity status=SUCCESS method=FlightSearchTest.tc03_ToCity()[pri:3, instance:co...)</span>
+                <span class="method-start">15137 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc04_SelectDate</span>
+                <span class="method-start">15662 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc03_ToCity status=SUCCESS method=FlightSearchTest.tc03_ToCity()[pri:3, instance:co...)</span>
+                <span class="method-start">17307 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc04_SelectDate</span>
+                <span class="method-start">17943 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc04_SelectDate status=FAILURE method=FlightSearchTest.tc04_SelectDate()[pri:4, ins...)</span>
+                <span class="method-start">30716 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc05_SelectClass</span>
+                <span class="method-start">31165 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc05_SelectClass status=SUCCESS method=FlightSearchTest.tc05_SelectClass()[pri:5, i...)</span>
+                <span class="method-start">33096 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc04_SelectDate status=FAILURE method=FlightSearchTest.tc04_SelectDate()[pri:4, ins...)</span>
+                <span class="method-start">33415 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc06_Search</span>
+                <span class="method-start">33649 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc05_SelectClass</span>
+                <span class="method-start">33965 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc05_SelectClass status=SUCCESS method=FlightSearchTest.tc05_SelectClass()[pri:5, i...)</span>
+                <span class="method-start">35852 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc06_Search</span>
+                <span class="method-start">36319 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc06_Search status=SUCCESS method=FlightSearchTest.tc06_Search()[pri:6, instance:co...)</span>
+                <span class="method-start">40850 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc07_ValidateResults</span>
+                <span class="method-start">41243 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc07_ValidateResults status=SUCCESS method=FlightSearchTest.tc07_ValidateResults()[...)</span>
+                <span class="method-start">41341 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc08_DisplayFlights</span>
+                <span class="method-start">41700 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc06_Search status=SUCCESS method=FlightSearchTest.tc06_Search()[pri:6, instance:co...)</span>
+                <span class="method-start">43482 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc07_ValidateResults</span>
+                <span class="method-start">43868 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc07_ValidateResults status=SUCCESS method=FlightSearchTest.tc07_ValidateResults()[...)</span>
+                <span class="method-start">43962 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc08_DisplayFlights</span>
+                <span class="method-start">44298 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc08_DisplayFlights status=FAILURE method=FlightSearchTest.tc08_DisplayFlights()[pr...)</span>
+                <span class="method-start">57181 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">57603 ms</span>
+              </div> <!-- configuration-class after -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenshot([TestResult name=tc08_DisplayFlights status=FAILURE method=FlightSearchTest.tc08_DisplayFlights()[pr...)</span>
+                <span class="method-start">59767 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">60204 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

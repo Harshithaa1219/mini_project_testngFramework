@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="12" failed="4" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-28T14:27:14 IST" name="IRCTC_Suite" finished-at="2026-04-28T14:28:18 IST" duration-ms="63631">
+    <groups>
+    </groups>
+    <test started-at="2026-04-28T14:27:14 IST" name="Edge_Test" finished-at="2026-04-28T14:28:15 IST" duration-ms="61028">
+      <class name="com.selenium.miniproject.FlightSearchTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:14 IST" name="setUp" finished-at="2026-04-28T14:27:19 IST" duration-ms="4720" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc01_LaunchSite()[pri:1, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:19 IST" name="tc01_LaunchSite" finished-at="2026-04-28T14:27:22 IST" duration-ms="2822" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_LaunchSite -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:22 IST" name="captureScreenshot" finished-at="2026-04-28T14:27:22 IST" duration-ms="492" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc01_LaunchSite status=SUCCESS method=FlightSearchTest.tc01_LaunchSite()[pri:1, instance:com.selenium.miniproject.FlightSearchTest@1a482e36] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="tc02_FromCity()[pri:2, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:22 IST" name="tc02_FromCity" finished-at="2026-04-28T14:27:25 IST" duration-ms="2560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_FromCity -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:25 IST" name="captureScreenshot" finished-at="2026-04-28T14:27:25 IST" duration-ms="467" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc02_FromCity status=SUCCESS method=FlightSearchTest.tc02_FromCity()[pri:2, instance:com.selenium.miniproject.FlightSearchTest@1a482e36] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="tc03_ToCity()[pri:3, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:25 IST" name="tc03_ToCity" finished-at="2026-04-28T14:27:29 IST" duration-ms="4032" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc03_ToCity -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:29 IST" name="captureScreenshot" finished-at="2026-04-28T14:27:30 IST" duration-ms="525" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc03_ToCity status=SUCCESS method=FlightSearchTest.tc03_ToCity()[pri:3, instance:com.selenium.miniproject.FlightSearchTest@1a482e36] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="tc04_SelectDate()[pri:4, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:30 IST" name="tc04_SelectDate" finished-at="2026-04-28T14:27:45 IST" duration-ms="15048" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element found by By.xpath: //div[contains(@class,'rdeparturedate')]
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 147.0.3912.86, fedcm:accounts: true, goog:processID: 30116, ms:edgeOptions: {debuggerAddress: localhost:61517}, msedge: {msedgedriverVersion: 147.0.3912.86 (3a0d90fcf938..., userDataDir: C:\Users\2485859\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61517/devtoo..., se:cdpVersion: 147.0.3912.86, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 52371c89a5793e88cdbb9a38fda5ec31]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //div[contains(@class,'rdeparturedate')]
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 147.0.3912.86, fedcm:accounts: true, goog:processID: 30116, ms:edgeOptions: {debuggerAddress: localhost:61517}, msedge: {msedgedriverVersion: 147.0.3912.86 (3a0d90fcf938..., userDataDir: C:\Users\2485859\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61517/devtoo..., se:cdpVersion: 147.0.3912.86, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 52371c89a5793e88cdbb9a38fda5ec31
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.selenium.miniproject.FlightSearchTest.tc04_SelectDate(FlightSearchTest.java:84)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_SelectDate -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:45 IST" name="captureScreenshot" finished-at="2026-04-28T14:27:45 IST" duration-ms="445" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc04_SelectDate status=FAILURE method=FlightSearchTest.tc04_SelectDate()[pri:4, instance:com.selenium.miniproject.FlightSearchTest@1a482e36] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="tc05_SelectClass()[pri:5, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:45 IST" name="tc05_SelectClass" finished-at="2026-04-28T14:27:47 IST" duration-ms="1930" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc05_SelectClass -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:47 IST" name="captureScreenshot" finished-at="2026-04-28T14:27:48 IST" duration-ms="553" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc05_SelectClass status=SUCCESS method=FlightSearchTest.tc05_SelectClass()[pri:5, instance:com.selenium.miniproject.FlightSearchTest@1a482e36] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="tc06_Search()[pri:6, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:48 IST" name="tc06_Search" finished-at="2026-04-28T14:27:55 IST" duration-ms="7200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc06_Search -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:55 IST" name="captureScreenshot" finished-at="2026-04-28T14:27:55 IST" duration-ms="393" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc06_Search status=SUCCESS method=FlightSearchTest.tc06_Search()[pri:6, instance:com.selenium.miniproject.FlightSearchTest@1a482e36] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="tc07_ValidateResults()[pri:7, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:55 IST" name="tc07_ValidateResults" finished-at="2026-04-28T14:27:56 IST" duration-ms="95" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc07_ValidateResults -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:56 IST" name="captureScreenshot" finished-at="2026-04-28T14:27:56 IST" duration-ms="359" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc07_ValidateResults status=SUCCESS method=FlightSearchTest.tc07_ValidateResults()[pri:7, instance:com.selenium.miniproject.FlightSearchTest@1a482e36] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="tc08_DisplayFlights()[pri:8, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:27:56 IST" name="tc08_DisplayFlights" finished-at="2026-04-28T14:28:11 IST" duration-ms="15480" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element found by By.cssSelector: div.right-searchbarbtm-in, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"div.right-searchbarbtm-in"}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 147.0.3912.86, fedcm:accounts: true, goog:processID: 30116, ms:edgeOptions: {debuggerAddress: localhost:61517}, msedge: {msedgedriverVersion: 147.0.3912.86 (3a0d90fcf938..., userDataDir: C:\Users\2485859\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61517/devtoo..., se:cdpVersion: 147.0.3912.86, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 52371c89a5793e88cdbb9a38fda5ec31]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.cssSelector: div.right-searchbarbtm-in, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"div.right-searchbarbtm-in"}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 147.0.3912.86, fedcm:accounts: true, goog:processID: 30116, ms:edgeOptions: {debuggerAddress: localhost:61517}, msedge: {msedgedriverVersion: 147.0.3912.86 (3a0d90fcf938..., userDataDir: C:\Users\2485859\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61517/devtoo..., se:cdpVersion: 147.0.3912.86, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 52371c89a5793e88cdbb9a38fda5ec31
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.selenium.miniproject.FlightSearchTest.tc08_DisplayFlights(FlightSearchTest.java:152)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc08_DisplayFlights -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:28:11 IST" name="captureScreenshot" finished-at="2026-04-28T14:28:12 IST" duration-ms="422" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc08_DisplayFlights status=FAILURE method=FlightSearchTest.tc08_DisplayFlights()[pri:8, instance:com.selenium.miniproject.FlightSearchTest@1a482e36] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.selenium.miniproject.FlightSearchTest@1a482e36]" started-at="2026-04-28T14:28:12 IST" name="tearDown" finished-at="2026-04-28T14:28:15 IST" duration-ms="3396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.selenium.miniproject.FlightSearchTest -->
+    </test> <!-- Edge_Test -->
+    <test started-at="2026-04-28T14:27:14 IST" name="Chrome_Test" finished-at="2026-04-28T14:28:18 IST" duration-ms="63631">
+      <class name="com.selenium.miniproject.FlightSearchTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:14 IST" name="setUp" finished-at="2026-04-28T14:27:19 IST" duration-ms="5035" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc01_LaunchSite()[pri:1, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:19 IST" name="tc01_LaunchSite" finished-at="2026-04-28T14:27:24 IST" duration-ms="4759" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_LaunchSite -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:24 IST" name="captureScreenshot" finished-at="2026-04-28T14:27:25 IST" duration-ms="573" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc01_LaunchSite status=SUCCESS method=FlightSearchTest.tc01_LaunchSite()[pri:1, instance:com.selenium.miniproject.FlightSearchTest@4567f35d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="tc02_FromCity()[pri:2, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:25 IST" name="tc02_FromCity" finished-at="2026-04-28T14:27:27 IST" duration-ms="2642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_FromCity -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:27 IST" name="captureScreenshot" finished-at="2026-04-28T14:27:28 IST" duration-ms="514" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc02_FromCity status=SUCCESS method=FlightSearchTest.tc02_FromCity()[pri:2, instance:com.selenium.miniproject.FlightSearchTest@4567f35d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="tc03_ToCity()[pri:3, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:28 IST" name="tc03_ToCity" finished-at="2026-04-28T14:27:32 IST" duration-ms="3773" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc03_ToCity -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:32 IST" name="captureScreenshot" finished-at="2026-04-28T14:27:32 IST" duration-ms="636" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc03_ToCity status=SUCCESS method=FlightSearchTest.tc03_ToCity()[pri:3, instance:com.selenium.miniproject.FlightSearchTest@4567f35d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="tc04_SelectDate()[pri:4, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:32 IST" name="tc04_SelectDate" finished-at="2026-04-28T14:27:48 IST" duration-ms="15472" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element found by By.xpath: //div[contains(@class,'rdeparturedate')]
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2485859\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57703}, goog:processID: 10408, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57703/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ef55647eabc2758dd8d93c48f50a60fc]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //div[contains(@class,'rdeparturedate')]
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2485859\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57703}, goog:processID: 10408, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57703/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ef55647eabc2758dd8d93c48f50a60fc
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.selenium.miniproject.FlightSearchTest.tc04_SelectDate(FlightSearchTest.java:84)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_SelectDate -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:48 IST" name="captureScreenshot" finished-at="2026-04-28T14:27:48 IST" duration-ms="548" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc04_SelectDate status=FAILURE method=FlightSearchTest.tc04_SelectDate()[pri:4, instance:com.selenium.miniproject.FlightSearchTest@4567f35d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="tc05_SelectClass()[pri:5, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:48 IST" name="tc05_SelectClass" finished-at="2026-04-28T14:27:50 IST" duration-ms="1884" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc05_SelectClass -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:50 IST" name="captureScreenshot" finished-at="2026-04-28T14:27:51 IST" duration-ms="467" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc05_SelectClass status=SUCCESS method=FlightSearchTest.tc05_SelectClass()[pri:5, instance:com.selenium.miniproject.FlightSearchTest@4567f35d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="tc06_Search()[pri:6, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:51 IST" name="tc06_Search" finished-at="2026-04-28T14:27:58 IST" duration-ms="7162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc06_Search -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:58 IST" name="captureScreenshot" finished-at="2026-04-28T14:27:58 IST" duration-ms="384" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc06_Search status=SUCCESS method=FlightSearchTest.tc06_Search()[pri:6, instance:com.selenium.miniproject.FlightSearchTest@4567f35d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="tc07_ValidateResults()[pri:7, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:58 IST" name="tc07_ValidateResults" finished-at="2026-04-28T14:27:58 IST" duration-ms="92" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc07_ValidateResults -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:58 IST" name="captureScreenshot" finished-at="2026-04-28T14:27:58 IST" duration-ms="336" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc07_ValidateResults status=SUCCESS method=FlightSearchTest.tc07_ValidateResults()[pri:7, instance:com.selenium.miniproject.FlightSearchTest@4567f35d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="tc08_DisplayFlights()[pri:8, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:27:58 IST" name="tc08_DisplayFlights" finished-at="2026-04-28T14:28:14 IST" duration-ms="15468" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element found by By.cssSelector: div.right-searchbarbtm-in, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"div.right-searchbarbtm-in"}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2485859\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57703}, goog:processID: 10408, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57703/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ef55647eabc2758dd8d93c48f50a60fc]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.cssSelector: div.right-searchbarbtm-in, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"div.right-searchbarbtm-in"}.
+(tried for 15 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2485859\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57703}, goog:processID: 10408, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57703/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ef55647eabc2758dd8d93c48f50a60fc
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+at com.selenium.miniproject.FlightSearchTest.tc08_DisplayFlights(FlightSearchTest.java:152)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc08_DisplayFlights -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:28:14 IST" name="captureScreenshot" finished-at="2026-04-28T14:28:14 IST" duration-ms="437" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc08_DisplayFlights status=FAILURE method=FlightSearchTest.tc08_DisplayFlights()[pri:8, instance:com.selenium.miniproject.FlightSearchTest@4567f35d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.selenium.miniproject.FlightSearchTest@4567f35d]" started-at="2026-04-28T14:28:14 IST" name="tearDown" finished-at="2026-04-28T14:28:18 IST" duration-ms="3398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.selenium.miniproject.FlightSearchTest -->
+    </test> <!-- Chrome_Test -->
+  </suite> <!-- IRCTC_Suite -->
+</testng-results>
